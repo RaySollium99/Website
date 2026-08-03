@@ -1,0 +1,127 @@
+### Personal
+- name: "RaySollium99.com"
+  description:
+    en: "This very website - rebuilt from scratch with Vue 3, Vite, and Vite-SSG"
+    pt: "Este site - reconstruído do zero com Vue 3, Vite e Vite-SSG"
+  url: "https://raysollium99.com"
+  github: "https://github.com/RaySollium99/Website"
+  status: "active"
+  type: "personal"
+  tags: ["Web", "Vue.js", "Vite", "i18n"]
+  year: "2026"
+  license: "MIT"
+  icon: "fa-solid fa-comet"
+  subProjects: []
+
+- name: "Sollium.NET"
+  description:
+    en: "My personal digital network of services and projects"
+    pt: "Minha rede digital pessoal de serviços e projetos"
+  url: "https://sollium.net"
+  github: "https://github.com/RaySollium99/Network"
+  status: "active"
+  type: "personal"
+  tags: ["Linux", "Docker", "Nginx", "Self-Hosting"]
+  year: "2026"
+  license: "Various"
+  icon: "fa-solid fa-globe"
+  subProjects:
+    - name: "Sollium Forever"
+      description:
+        en: "Archiving and Preserving My History Online... Even the Bad Momennts!"
+        pt: "Arquivando e Preservando Minha História Online... Até os momentos ruins!"
+      url: "https://forever.sollium.net"
+      status: "active"
+    - name: "Sollium Download"
+      description:
+        en: "Centralized Repository for Downloading ALL of my Projects"
+        pt: "Repositório Centralizado pra Baixar TODOS os meus Projetos"
+      url: "https://dl.sollium.net"
+      status: "active"
+
+- name: "AndroLomiri"
+  description:
+    en: "An app that brings the Lomiri from Ubuntu Touch to... ANDROID?!"
+    pt: "Um app que traz a Lomiri do Ubuntu Touch para o... ANDROID?!"
+  url: "https://androlomiri.sollium.net"
+  github: "https://github.com/RaySollium99/AndroLomiri"
+  status: "active"
+  type: "personal"
+  tags: ["Android", "Rust", "Linux", "Dream"]
+  year: "2026"
+  license: "GPLv3"
+  icon: "fa-solid fa-mobile-screen"
+  subProjects: []
+
+- name: "VectorDrive"
+  description:
+    en: "A fork of PicoDrive for PSP, skinned to look like Sonic's UGC"
+    pt: "Um fork do PicoDrive de PSP, feito pra parecer o Sonic's UGC"
+  url: "https://vectordrive.sollium.net"
+  github: "https://github.com/RaySollium99/VectorDrive"
+  status: "active"
+  type: "personal"
+  tags: ["PSP", "C", "Python", "Dream"]
+  year: "2024"
+  license: "MIT"
+  icon: "fa-solid fa-gamepad"
+  subProjects: []
+
+### Community
+- name: "OpenVelocity"
+  description:
+    en: "An open-source, extensible, and ultra lightweight engine for racing games"
+    pt: "Uma engine open-source, extensível e ultra leve pra jogos de corrida"
+  url: "https://openvelocity.sollium.net"
+  github: "https://github.com/OpenVelocity"
+  status: "dev"
+  type: "community"
+  tags: ["GameDev", "C++", "Lua", "Dream"]
+  year: "2026"
+  license: "GPLv3"
+  icon: "fa-solid fa-bolt-lightning"
+  subProjects: []
+
+- name: "OpenFlashCenter"
+  description:
+    en: "A multiplatform, open-source recreation of Flash Center"
+    pt: "Uma recriação multiplataforma e open source do Flash Center"
+  url: "https://openflashcenter.sollium.net"
+  github: "https://github.com/OpenFlashCenter"
+  status: "dev"
+  type: "community"
+  tags: ["Electron", "JavaScript", "Flash", "Dream"]
+  year: "2026"
+  license: "MIT"
+  icon: "fa-solid fa-atom-simple"
+  subProjects: []
+
+### ITA Cloud
+- name: "ByteOS"
+  description:
+    en: "The operating system for Byte Museum. Made for MC Studios"
+    pt: "O sistema operacional do Byte Museum. Feito para a MC Studios"
+  url: "https://byteos.demo.itacloud.com.br"
+  github: ""
+  status: "archived"
+  type: "itacloud"
+  tags: ["Web", "CSS", "JavaScript", "Client"]
+  year: "2026"
+  license: "Closed"
+  icon: "fa-solid fa-ghost"
+  subProjects: []
+
+### Contributed
+- name: "PedroTube"
+  description:
+    en: "The Old YouTube of Brazilians! Collaboration with Grupo Pii"
+    pt: "O YouTube Antigo dos Brasileiros! Collab com o Grupo Pii"
+  url: "https://forever.sollium.net/pedrotube.png"
+  github: ""
+  status: "archived"
+  type: "contributed"
+  tags: ["Web", "PHP", "JavaScript", "Friends"]
+  year: "2023"
+  license: "Closed"
+  icon: "fa-brands fa-youtube"
+  subProjects: []

@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Início / Sobre",
+    "devices": "Dispositivos",
+    "gallery": "Galeria",
+    "projects": "Projetos",
+    "blog": "Blog",
+    "contact": "Contato",
+    "cave": "Cave"
+  },
+  "footer": {
+    "copyleft": "Copyleft (ɔ) {year} RaySollium99"
+  },
+  "devices": {
+    "title": "Meus Dispositivos",
+    "subtitle": "Aqui está uma lista dos dispositivos que uso diariamente.",
+    "secondaryTitle": "Dispositivos Secundários e Acessórios",
+    "specifications": "Especificações",
+    "os": "Sistema",
+    "cpu": "Processador",
+    "ram": "Memória RAM",
+    "storage": "Armazenamento",
+    "gpu": "Placa de Vídeo",
+    "psu": "Fonte",
+    "case": "Gabinete",
+    "display": "Tela",
+    "peripherals": "Periféricos"
+  },
+  "gallery": {
+    "title": "Galeria de Arte & Referência da Minha Fursona",
+    "subtitle": "Uma coleção de artes e informações gerais sobre minha fursona, Ray Sollium.",
+    "artist": "Feito por",
+    "close": "Fechar",
+    "fursonaTitle": "Informação da Fursona",
+    "refSheet": "Folha de Referência",
+    "refSheetBy": "Feito por",
+    "artistRulesTitle": "Regras para Artistas",
+    "dontsTitle": "O que não fazer",
+    "dontItem1": "NSFW e NSFL, de qualquer e todo tipo",
+    "dontItem2": "Versões ou edits \"edgy\"",
+    "dontItem3": "Troca de gênero",
+    "dosTitle": "O que fazer",
+    "dosItem1": "Desenhar sem perguntar primeiro",
+    "dosItem2": "Desenhos saudáveis",
+    "dosItem3": "Mudanças de Design"
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Projetos e trabalhos de software que eu fiz ou contribuí.",
+    "viewProject": "Ver projeto",
+    "viewWebsite": "Website",
+    "viewGitHub": "Código Fonte",
+    "filterAll": "Todos",
+    "filterPersonal": "Pessoal",
+    "filterCommunity": "Comunidade",
+    "filterItacloud": "ITA Cloud",
+    "filterContributed": "Contrib",
+    "subProjects": "Sub-Projetos",
+    "noProjects": "Nenhum projeto encontrado."
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Bem-vindo ao meu blog pessoal. Leia algumas das minhas atualizações e notas.",
+    "readMore": "Ler post",
+    "postedOn": "Postado em",
+    "back": "Voltar ao Blog",
+    "aiDisclaimer": "Esses posts foram originalmente escritos em Inglês e traduzidos em Português usando IA, mas não se preocupe! Foram 100% revisados por mim pessoalmente, e eu garanto que você não vai se arrepender de ler!",
+    "tableOfContents": "Sumário",
+    "subposts": "Sub-Posts",
+    "comments": "Comentários",
+    "noComments": "Nenhum comentário ainda. Seja o primeiro a comentar!",
+    "namePlaceholder": "Seu nome",
+    "emailPlaceholder": "Seu email",
+    "commentPlaceholder": "Escreva um comentário...",
+    "submitComment": "Enviar Comentário",
+    "submitting": "Enviando..."
+  },
+  "contact": {
+    "title": "Contatar RaySollium99",
+    "warning": "Se alguém entrar em contato com você primeiro (grande sinal de alerta) e não for nenhuma das contas abaixo, você está conversando com um golpista.",
+    "accountsTitle": "Contas Oficiais e Públicas",
+    "filterAll": "Todos",
+    "filterImportant": "Importantes",
+    "filterWebsites": "Websites",
+    "filterTelegram": "Telegram",
+    "filterMessaging": "Mensagens",
+    "filterSocials": "Redes Sociais",
+    "filterMedia": "Mídia & Jogos"
+  }
+}

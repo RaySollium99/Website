@@ -1,0 +1,90 @@
+{
+  "nav": {
+    "home": "Home / About",
+    "devices": "Devices",
+    "gallery": "Gallery",
+    "projects": "Projects",
+    "blog": "Blog",
+    "contact": "Contact",
+    "cave": "Cave"
+  },
+  "footer": {
+    "copyleft": "Copyleft (ɔ) {year} RaySollium99"
+  },
+  "devices": {
+    "title": "My Devices",
+    "subtitle": "Here is a list of the tech devices I use daily.",
+    "secondaryTitle": "Secondary & Accessory Devices",
+    "specifications": "Specifications",
+    "os": "OS",
+    "cpu": "CPU",
+    "ram": "RAM",
+    "storage": "Storage",
+    "gpu": "GPU",
+    "psu": "PSU",
+    "case": "Case",
+    "display": "Display",
+    "peripherals": "Peripherals"
+  },
+  "gallery": {
+    "title": "Art Gallery & Fursona Reference",
+    "subtitle": "A collection of art and general information for my fursona, Ray Sollium.",
+    "artist": "Made by",
+    "close": "Close",
+    "fursonaTitle": "Fursona Information",
+    "refSheet": "Reference Sheet",
+    "refSheetBy": "Made by",
+    "artistRulesTitle": "Artist Rules",
+    "dontsTitle": "What NOT to do",
+    "dontItem1": "NSFW/NSFL, any and all kinds",
+    "dontItem2": "Edgy versions or edits",
+    "dontItem3": "Gender swaps",
+    "dosTitle": "What to do",
+    "dosItem1": "Draw without asking first",
+    "dosItem2": "Wholesome art",
+    "dosItem3": "Design changes"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Software projects and work I've built or contributed to.",
+    "viewProject": "View project",
+    "viewWebsite": "Website",
+    "viewGitHub": "Source Code",
+    "filterAll": "All",
+    "filterPersonal": "Personal",
+    "filterCommunity": "Community",
+    "filterItacloud": "ITA Cloud",
+    "filterContributed": "Contrib",
+    "subProjects": "Sub-Projects",
+    "noProjects": "No projects found."
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Welcome to my personal blog. Read some of my updates and notes.",
+    "readMore": "Read post",
+    "postedOn": "Posted on",
+    "back": "Back to Blog",
+    "aiDisclaimer": "These posts were originally written in English and translated to Portuguese by AI, but worry not! It is 100% proof-read by me personally, and i guarantee you won't regret reading it!",
+    "tableOfContents": "Table of Contents",
+    "subposts": "Sub-Posts",
+    "comments": "Comments",
+    "noComments": "No comments yet. Be the first to comment!",
+    "namePlaceholder": "Your name",
+    "emailPlaceholder": "Your email",
+    "commentPlaceholder": "Write a comment...",
+    "submitComment": "Post Comment",
+    "submitting": "Posting..."
+  },
+  "contact": {
+    "title": "Contact RaySollium99",
+    "warning": "If someone contacts you first (huge red flag) and it's not any of the accounts below, you are talking to a scammer.",
+    "accountsTitle": "Official & Public Accounts",
+    "filterAll": "All",
+    "filterImportant": "Important",
+    "filterWebsites": "Websites",
+    "filterTelegram": "Telegram",
+    "filterMessaging": "Messaging",
+    "filterSocials": "Socials",
+    "filterMedia": "Media & Gaming"
+  }
+}

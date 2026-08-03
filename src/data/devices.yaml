@@ -1,0 +1,72 @@
+deskSetup:
+  image: "/img/devices/full-setup.png"
+  caption:
+    en: "My full desk setup (Temporary Desk)"
+    pt: "Minha mesa completa (Mesa Temporária)"
+
+main:
+  - id: orion
+    name: "Main Computer (Orion)"
+    image: "/img/devices/orion.png"
+    specs:
+      OS: "Kubuntu 26.04 LTS"
+      CPU: "Ryzen 5 5500 (6C/12T)"
+      RAM: "Mancer Astrion 32GB (2x16) 3200MHz DDR4"
+      Storage: "Mancer Reaper RF 1TB SSD"
+      GPU: "XFX RX 7600 8GB GPU"
+      PSU: "Aigo Darkflash AT550 PSU"
+      Case: "Mancer Narok V2 Gaming Case"
+      Display: "Pichau Athen V3S 27in 100Hz IPS Monitor"
+      Peripherals: "Pichau Netuno V2 Keyboard/Mouse/Headset Kit"
+      Prebuilt: "Pichau Abaddon Prebuilt"
+
+### Commented out cuz i don't own them yet
+### I need to get this website launched ASAP
+
+### Currently broken, probably won't fix
+#  - id: nova
+#    name: "Secondary Computer (Nova)"
+#    image: "/img/devices/nova.png"
+#    specs:
+#      Model: "Lenovo ThinkPad T480"
+#      OS: "Kubuntu 26.04"
+#      CPU: "Intel Core i7 8650U (4C/8T)"
+#      RAM: "SAMSUNG 32GB (2x16) 2666MHz DDR4"
+#      Storage: "Crucial BX500 2TB SSD"
+#      Display: "1080p 60Hz 'Vox' IPS Display"
+
+### Not purchased Yet
+#  - id: comet
+#    name: "Phone (Comet)"
+#    image: "/img/devices/comet.png"
+#    specs:
+#      Model: "Xiaomi Redmi K60"
+#      OS: "Murena /e/OS (Mondrian)"
+#      CPU: "Qualcomm Snapdragon 8+ Gen1"
+#      RAM: "16GB LPDDR5 RAM"
+#      Storage: "1TB UFS 3.1 Storage"
+#      Display: "6.67in 1440p OLED 120Hz Display"
+
+# secondary:
+
+### Currently Broken
+#  - id: t410
+#    name: "Lenovo ThinkPad T410"
+#    image: "/img/devices/t410.png"
+#    specs:
+#      Model: "????"
+#      OS: "Windows 7"
+#      CPU: "Intel Core i5"
+#      Storage: "240GB TGT SSD"
+#      Usage: "Windows 7 Laptop"
+
+### Currently Broken     
+#  - id: p80
+#    name: "Cubot P80"
+#    image: "/img/devices/p80.png"
+#    specs:
+#      Model: "Cubot P80"
+#      OS: "Android 13"
+#      RAM: "8GB LPDDR4"
+#      Storage: "256GB UFS"
+#      Usage: "Secondary Phone"

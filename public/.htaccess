@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Don't rewrite API requests
+    RewriteCond %{REQUEST_URI} ^/api/
+    RewriteRule ^ - [L]
+
+    # SPA fallback
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ /index.html [L]
+</IfModule>
