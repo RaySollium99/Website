@@ -1,8 +1,8 @@
 deskSetup:
   image: "/img/devices/full-setup.png"
   caption:
-    en: "My full desk setup (Temporary Desk)"
-    pt: "Minha mesa completa (Mesa Temporária)"
+    en: "My full desk setup"
+    pt: "Minha mesa completa"
 
 main:
   - id: orion
@@ -12,6 +12,7 @@ main:
       OS: "Kubuntu 26.04 LTS"
       CPU: "Ryzen 5 5500 (6C/12T)"
       RAM: "Mancer Astrion 32GB (2x16) 3200MHz DDR4"
+      Motherboard: "Mancer A520M-DXV4"
       Storage: "Mancer Reaper RF 1TB SSD"
       GPU: "XFX RX 7600 8GB GPU"
       PSU: "Aigo Darkflash AT550 PSU"
@@ -23,19 +24,19 @@ main:
 ### Commented out cuz i don't own them yet
 ### I need to get this website launched ASAP
 
-### Currently broken, probably won't fix
+### Not purchased yet
 #  - id: nova
 #    name: "Secondary Computer (Nova)"
 #    image: "/img/devices/nova.png"
 #    specs:
-#      Model: "Lenovo ThinkPad T480"
-#      OS: "Kubuntu 26.04"
+#      Model: "Microsoft Surface Pro 3"
+#      OS: "Windows 10 LTSC 2021"
 #      CPU: "Intel Core i7 8650U (4C/8T)"
 #      RAM: "SAMSUNG 32GB (2x16) 2666MHz DDR4"
 #      Storage: "Crucial BX500 2TB SSD"
 #      Display: "1080p 60Hz 'Vox' IPS Display"
 
-### Not purchased Yet
+### Not purchased yet
 #  - id: comet
 #    name: "Phone (Comet)"
 #    image: "/img/devices/comet.png"
@@ -49,16 +50,17 @@ main:
 
 # secondary:
 
-### Currently Broken
-#  - id: t410
-#    name: "Lenovo ThinkPad T410"
-#    image: "/img/devices/t410.png"
+### Purchased, waiting to buy K60/SP3 to ship
+#  - id: triplert
+#    name: "Microsoft Surface RT"
+#    image: "/img/devices/triplert.png"
 #    specs:
-#      Model: "????"
-#      OS: "Windows 7"
-#      CPU: "Intel Core i5"
-#      Storage: "240GB TGT SSD"
-#      Usage: "Windows 7 Laptop"
+#      Model: "#1516"
+#      OS: "Windows RT 8.1"
+#      CPU: "NVIDIA Tegra 3"
+#      Storage: "64GB eMMC + 256GB microSD"
+#      Usage: "Infinite Tinkering Machine"
+#      Comment: "These things are stupid cheap and amazing for mods."
 
 ### Currently Broken     
 #  - id: p80
@@ -70,3 +72,4 @@ main:
 #      RAM: "8GB LPDDR4"
 #      Storage: "256GB UFS"
 #      Usage: "Secondary Phone"
+#      Comment: "Intended to be a temporary phone, got it 1 day before PRC became a thing"

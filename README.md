@@ -1,6 +1,6 @@
-# RaySollium99.com
-
 ![RaySollium99](./public/banner.png)
+
+# RaySollium99.com
 
 My new personal website, built with Vue.JS 3, Vite-SSG, and a high dose of sleep deprivation
 

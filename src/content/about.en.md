@@ -1,4 +1,4 @@
-**My name is Pedro Loures, but i go by Ray Sollium online. I'm just an average 16 year old (11/11/2009) tech nerd on the web.**
+**My name is Pedro Loures, but i go by Ray Sollium online. I'm just an average 17 year old (11/11/2009) tech nerd on the web.**
 
 I am a upper-mid software developer, primarily writing software for business clients online and in real life, largely small-medium in size. As of right now i am currently switching to make high quality SaaS products for the same business clients. You can find out more about that mess over at [**ITA Cloud**](https://itacloud.com.br) (My company for business clients, primarily associated to me in real life).
 

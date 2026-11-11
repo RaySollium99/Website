@@ -62,7 +62,7 @@ const closeLightbox = () => {
     <div class="refsheet-section">
       <div class="refsheet-header">
         <h2>{{ t('gallery.refSheet') }}</h2>
-        <p class="refsheet-credit">{{ t('gallery.refSheetBy') }} <a href="https://yourpalaxl.github.io" target="_blank" rel="noopener noreferrer">Axl Woodland</a></p>
+        <p class="refsheet-credit">{{ t('gallery.refSheetBy') }} <a href="https://yourpalaxl.com" target="_blank" rel="noopener noreferrer">Axl Woodland</a></p>
       </div>
       <img src="/img/fursona/refsheet.png" alt="Ray Sollium Reference Sheet" class="refsheet-image" />
     </div>

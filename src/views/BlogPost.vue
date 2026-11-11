@@ -39,6 +39,45 @@ const postFrontmatter = computed(() => {
   return frontmatter
 })
 
+const videoEmbedUrl = computed(() => {
+  const source = postFrontmatter.value.video
+  if (typeof source !== 'string' || !source) return ''
+
+  try {
+    const url = new URL(source)
+    const hostname = url.hostname.toLowerCase().replace(/^www\./, '')
+
+    if (hostname === 'youtu.be') {
+      const videoId = url.pathname.split('/').filter(Boolean)[0]
+      return videoId ? `https://www.youtube.com/embed/${videoId}${url.search}` : source
+    }
+
+    if (hostname === 'youtube.com' || hostname === 'm.youtube.com' || hostname === 'youtube-nocookie.com') {
+      if (url.pathname === '/watch') {
+        const videoId = url.searchParams.get('v')
+        const query = new URLSearchParams(url.search)
+        query.delete('v')
+        const queryString = query.toString()
+        return videoId ? `https://www.youtube.com/embed/${videoId}${queryString ? `?${queryString}` : ''}` : source
+      }
+
+      if (url.pathname.startsWith('/shorts/')) {
+        const videoId = url.pathname.split('/').filter(Boolean)[1]
+        return videoId ? `https://www.youtube.com/embed/${videoId}${url.search}` : source
+      }
+    }
+
+    if (hostname === 'vimeo.com') {
+      const videoId = url.pathname.match(/\/(\d+)(?:\/)?$/)?.[1]
+      return videoId ? `https://player.vimeo.com/video/${videoId}${url.search}` : source
+    }
+  } catch (e) {
+    console.warn('Invalid video URL in blog post:', source)
+  }
+
+  return source
+})
+
 const backRoute = computed(() => {
   return locale.value === 'br' ? '/br/blog' : '/en/blog'
 })
@@ -206,9 +245,19 @@ watch(id, () => {
             </p>
           </div>
 
-          <!-- Cover Image -->
+          <!-- Video cover takes precedence over the listing cover image. -->
+          <div v-if="videoEmbedUrl" class="blog-post-video-hero">
+            <iframe
+              :src="videoEmbedUrl"
+              :title="postFrontmatter.title"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+
           <img
-            v-if="postFrontmatter.cover"
+            v-else-if="postFrontmatter.cover"
             :src="postFrontmatter.cover"
             :alt="postFrontmatter.title"
             class="blog-post-cover-hero"

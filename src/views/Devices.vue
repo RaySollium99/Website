@@ -24,14 +24,11 @@ const toggleSecondary = (id) => {
     <p class="devices-subtitle">{{ t('devices.subtitle') }}</p>
 
     <!-- Desk Setup Hero -->
-    <!-- Commented out cuz i need a better picture -->
-
-    <!--
     <div v-if="devices.deskSetup" class="desk-setup-section">
       <img :src="devices.deskSetup.image" :alt="devices.deskSetup.caption[locale === 'br' ? 'pt' : 'en']" class="desk-setup-img" />
       <p class="desk-setup-caption">{{ devices.deskSetup.caption[locale === 'br' ? 'pt' : 'en'] }}</p>
     </div>
-    -->
+
     <!-- Main Devices Rows -->
     <div class="devices-rows">
       <div v-for="device in devices.main" :key="device.id" class="device-row-card">

@@ -10,3 +10,7 @@
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ /index.html [L]
 </IfModule>
+
+<Files "data/comments.json">
+    Require all denied
+</Files>

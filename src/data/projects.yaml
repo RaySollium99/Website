@@ -28,7 +28,7 @@
   subProjects:
     - name: "Sollium Forever"
       description:
-        en: "Archiving and Preserving My History Online... Even the Bad Momennts!"
+        en: "Archiving and Preserving My History Online... Even the Bad Moments!"
         pt: "Arquivando e Preservando Minha História Online... Até os momentos ruins!"
       url: "https://forever.sollium.net"
       status: "active"
@@ -41,8 +41,8 @@
 
 - name: "AndroLomiri"
   description:
-    en: "An app that brings the Lomiri from Ubuntu Touch to... ANDROID?!"
-    pt: "Um app que traz a Lomiri do Ubuntu Touch para o... ANDROID?!"
+    en: "An app that brings Lomiri to... ANDROID?!"
+    pt: "Um app que traz o Lomiri para o... ANDROID?!"
   url: "https://androlomiri.sollium.net"
   github: "https://github.com/RaySollium99/AndroLomiri"
   status: "active"
@@ -68,15 +68,15 @@
   subProjects: []
 
 ### Community
-- name: "OpenVelocity"
+- name: "VelocityDrift"
   description:
     en: "An open-source, extensible, and ultra lightweight engine for racing games"
     pt: "Uma engine open-source, extensível e ultra leve pra jogos de corrida"
-  url: "https://openvelocity.sollium.net"
-  github: "https://github.com/OpenVelocity"
+  url: "https://velocitydrift.sollium.net"
+  github: "https://github.com/VelocityDrift"
   status: "dev"
   type: "community"
-  tags: ["GameDev", "C++", "Lua", "Dream"]
+  tags: ["Retro", "C++", "PDX", "Dream"]
   year: "2026"
   license: "GPLv3"
   icon: "fa-solid fa-bolt-lightning"
@@ -90,7 +90,21 @@
   github: "https://github.com/OpenFlashCenter"
   status: "dev"
   type: "community"
-  tags: ["Electron", "JavaScript", "Flash", "Dream"]
+  tags: ["Tauri", "Rust", "JavaScript", "Flash"]
+  year: "2026"
+  license: "MIT"
+  icon: "fa-solid fa-atom-simple"
+  subProjects: []
+
+- name: "TripleRT"
+  description:
+    en: "Me tinkering with my 20$ Microsoft Surface RT"
+    pt: "Eu brincando com meu Microsoft Surface RT de R$100"
+  url: "https://triplert.sollium.net"
+  github: "https://github.com/TripleRT-RS99"
+  status: "dev"
+  type: "community"
+  tags: ["C++", "Linux", "Android", "Dream"]
   year: "2026"
   license: "MIT"
   icon: "fa-solid fa-atom-simple"
